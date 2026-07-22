@@ -47,6 +47,7 @@ public class BubbleSortDemo1 {
               //{
               //    System.out.println("R" + price + "");
               //}
+              
         }
         // Display the output after sorting
               System.out.println("Prices after sorting:");
